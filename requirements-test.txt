@@ -6,5 +6,5 @@ tinysegmenter==0.4
 # 自動的に入らないため個別にピン。pytest-homeassistant-custom-component / homeassistant を
 # バンプする際はこの3つも合わせて見直すこと。
 gazetteer-matcher==1.2.0
-hassil==3.13.0
+hassil==3.13.1
 home-assistant-intents>=2026.11.25
